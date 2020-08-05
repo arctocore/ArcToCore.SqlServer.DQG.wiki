@@ -1,0 +1,1 @@
+Copyright © ArcToCore A/S 2017
